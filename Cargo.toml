@@ -24,7 +24,7 @@ tiktoken = { version = "=4.1.2", default-features = false, features = ["vocab-op
 unicode-normalization = "0.1"
 unicode-segmentation = "1.11"
 rayon = "1.10"
-mimalloc = { version = "0.1.43", optional = true }
+mimalloc = { version = "3.7.3", optional = true }
 
 # Python bindings. Optional: Rust users never compile or link PyO3. Enabled by `--features python`
 # (maturin does this for the wheel, see `[tool.maturin]` in pyproject.toml).
